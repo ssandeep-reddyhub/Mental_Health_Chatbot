@@ -1,0 +1,14 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": ["Hi there! How are you feeling today?", "Hello! I'm here for you. What's on your mind?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you"],
+      "responses": ["Take care of yourself. I'm here whenever you need to talk.", "Goodbye! Remember, you're not alone."]
+    }
+  ]
+}
